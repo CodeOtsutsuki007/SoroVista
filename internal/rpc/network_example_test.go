@@ -16,5 +16,5 @@ func ExampleNetworkName() {
 	// testnet
 	// mainnet
 	// futurenet
-	// 
+	// unknown
 }
