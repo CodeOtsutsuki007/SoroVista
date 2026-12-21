@@ -1,6 +1,6 @@
 module github.com/sorotrail/sorovista
 
-go 1.26.12
+go 1.27.5
 
 require (
 	github.com/go-chi/chi/v5 v5.5.0
@@ -15,6 +15,7 @@ require (
 	go.opentelemetry.io/otel/sdk v1.48.0
 	go.opentelemetry.io/otel/trace v1.48.0
 	go.yaml.in/yaml/v3 v3.0.6
+	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/time v0.16.0
 )
 
