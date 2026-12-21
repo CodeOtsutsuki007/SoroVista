@@ -21,6 +21,6 @@ func ExampleLoad() {
 	fmt.Println(cfg.SoroTrailURL)
 
 	// Output:
-	sorotrail
-	http://localhost:8080
+	// sorotrail
+	// http://localhost:8080
 }
